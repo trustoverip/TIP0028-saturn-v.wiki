@@ -8,6 +8,8 @@ Characteristics of the Saturn-V TIP:
 * Design principles: Designed for privacy (ZKPs and selective disclosure)
 * Technology stack: [Aries Interoperability Profile (AIP)](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0302-aries-interop-profile) and [Hyperledger Indy](https://github.com/hyperledger/indy-node)
 
+New vendors should follow the [[Testing Preparation]] instructions.
+
 ## News
 * [Announcement of Saturn-V](https://trustoverip.org/blog/2020/10/19/trust-over-ip-foundation-introduces-a-new-tool-for-interoperable-digital-trust/)
 	* [Evernym's announcement](https://www.evernym.com/blog/evernym-joins-with-other-solution-providers-to-achieve-interoperability-milestone/)
