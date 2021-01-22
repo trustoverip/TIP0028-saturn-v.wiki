@@ -9,6 +9,13 @@ Each vendor that participates in the Saturn-V Interoperability Testing effort **
 
 ## Vendor Setup Instructions
 
+### Vendor Template (add your product using this template)
+* Mobile holder app
+* Issuer / verifier app
+* Problem reporting process
+* Notes
+
+
 ### Evernym
 * Mobile app access
    * [demo site with links to downloads](https://connect.me/)
@@ -17,7 +24,7 @@ Each vendor that participates in the Saturn-V Interoperability Testing effort **
    * [Sign-up](https://www.evernym.com/sandbox/)
 * Problem reporting process
    * Preferred approach is the "Sandbox support"
-   * Report issues [here](mailto:richard.esplin@evernym.com) 
+   * Can escalate issues to [Richard Esplin](mailto:richard.esplin@evernym.com) 
 * Notes
    * Verity Sandbox defaults to Sovrin StagingNet.
    * Connect.Me defaults to Sovrin MainNet, but during installation there is a toggle switch at the bottom of the screen for switching to Sovrin StagingNet.
