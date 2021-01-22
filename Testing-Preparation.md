@@ -67,4 +67,4 @@ Each vendor that participates in the Saturn-V Interoperability Testing effort **
    * [Developer Tutorial](https://docs.igrant.io/ssi/ssi-apg)
    * Registration performed with SovrinStaging
 * Reporting issues
-   * Contact [ssi@igrant.io](mailto:ssi@igrant.io] or `@Jan Lindquiston` on Slack channel
+   * Contact [ssi@igrant.io](mailto:ssi@igrant.io) or `@Jan Lindquiston` on Slack channel
