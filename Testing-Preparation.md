@@ -5,7 +5,7 @@ All vendor peer communications should be handled via the Slack channel.
 Each vendor that participates in the Saturn-V Interoperability Testing effort **MUST** do the following:
 
 1. **Submit a Vendor Profile PR**: Open an [issue](https://github.com/trustoverip/TIP0028-saturn-v/issues) that will ADD a vendor profile record to the [Stakeholders section of the Saturn V TIP](https://trustoverip.github.io/TIP0028-saturn-v/).
-2. **Add Vendor Setup Instructions**: Update this Wiki Page with the instructions necessary for peer vendors to test against your software. 
+2. **Add Vendor Setup Instructions**: Create an issue with the instructions necessary for peer vendors to test against your software, and we will add it to this wiki page. We will also add you as a contributor to this repo so that you can keep the wiki up-to-date and contribute in other ways.
 
 ## Vendor Setup Instructions
 
