@@ -13,6 +13,16 @@ Characteristics of the Saturn-V TIP:
 	* [Evernym's announcement](https://www.evernym.com/blog/evernym-joins-with-other-solution-providers-to-achieve-interoperability-milestone/)
 	* [Trinsic's announcement](https://trinsic.id/trinsic-commitment-to-interoperability-ahead-of-iiw/)
 
+## GitHub Repo
+
+* [Code Repo](https://github.com/trustoverip/TIP0028-saturn-v)
+* [Issues](https://github.com/trustoverip/TIP0028-saturn-v/issues)
+* [Discussions Board](https://github.com/trustoverip/TIP0028-saturn-v/discussions)
+
+## ToIP Slack
+
+* Workspace: _trustoverip.slack.com_
+* Channel: #tswg-tip-saturnv-interop
 
 ## Meetings and Communications
 
@@ -40,14 +50,3 @@ Participants collaborate on the maturation of the Saturn V Recommendation within
 #### Meeting Schedule
 * Every Friday at 9AM US Eastern for 30 minutes.
 * Everyone is welcome. Contact David Luchuk or Dan Gisolfi to get the meeting invite.
-
-## GitHub Repo
-
-* [Code Repo](https://github.com/trustoverip/TIP0028-saturn-v)
-* [Issues](https://github.com/trustoverip/TIP0028-saturn-v/issues)
-* [Discussions Board](https://github.com/trustoverip/TIP0028-saturn-v/discussions)
-
-## ToIP Slack
-
-* Workspace: _trustoverip.slack.com_
-* Channel: #tswg-tip-saturnv-interop
