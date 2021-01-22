@@ -4,7 +4,7 @@
 This Wiki is intended as a public communication forum for the ongoing activity around the maturation of the Saturn-V ToIP Interoperability Profile (TIP) as sponsored by the ToIP Technology Stack WG. 
 
 Characteristics of the Saturn-V TIP:
-* Use cases: Issuing, Holding, Verifying (including connection-less Verification)
+* Target use cases: Issuing, Holding, Verifying (including connection-less Verification)
 * Design principles: Designed for privacy (ZKPs and selective disclosure)
 * Technology stack: [Aries Interoperability Profile (AIP)](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0302-aries-interop-profile) and [Hyperledger Indy](https://github.com/hyperledger/indy-node)
 
