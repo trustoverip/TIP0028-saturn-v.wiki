@@ -45,8 +45,8 @@ The [Saturn-V TIP](https://trustoverip.github.io/TIP0028-saturn-v/) is a ToIP Re
 Participants collaborate on the maturation of the Saturn V Recommendation within the ToIP Foundation ([See TIP0028](https://github.com/trustoverip/TIP0028-saturn-v)).
 
 #### Meeting Schedule
-* TBD
-* Contact David Luchuk or Dan Gisolfi to get the meeting invite.
+* Every Friday at 9:30AM US Eastern for 30 minutes.
+* Everyone is welcome. Contact David Luchuk or Dan Gisolfi to get the meeting invite.
 
 ### Saturn V Vendor Interoperability Scrum
 
