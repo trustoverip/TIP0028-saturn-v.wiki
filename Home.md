@@ -25,12 +25,6 @@ The [Saturn-V TIP](https://trustoverip.github.io/TIP0028-saturn-v/) is a ToIP Re
 * Vendors use ```pull-requests``` against our [Saturn-V Repo](https://github.com/trustoverip/TIP0028-saturn-v) to update the TIP live website. 
 * New vendors should follow the [[Testing Preparation]] instructions.
 
-
-## News
-* [Announcement of Saturn-V](https://trustoverip.org/blog/2020/10/19/trust-over-ip-foundation-introduces-a-new-tool-for-interoperable-digital-trust/)
-	* [Evernym's announcement](https://www.evernym.com/blog/evernym-joins-with-other-solution-providers-to-achieve-interoperability-milestone/)
-	* [Trinsic's announcement](https://trinsic.id/trinsic-commitment-to-interoperability-ahead-of-iiw/)
-
 ## GitHub Repo
 
 * [Code Repo](https://github.com/trustoverip/TIP0028-saturn-v)
