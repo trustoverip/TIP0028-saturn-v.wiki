@@ -6,7 +6,7 @@ These are some tips when developing interop tests. Some are tied to certains too
 
 A very useful tool to check Sovrin Staging is the [Indyscan](https://indyscan.io/txs/SOVRIN_STAGINGNET/domain). You can check registered DID by selecting "NYM", check registered schemas by selecting "SCHEMA" and check credential definitions by selecting "CLAIM_DEF". In some circumstances when registering a new schema IF the schema version is the same as the old one you will not be able to register using the same version number. Important to bump up the version number.
 
-![](docs/images/tools_indyscan.png)
+![](https://github.com/trustoverip/TIP0028-saturn-v/blob/bfd139adc092f136118f16842f097e050d8b4f31/docs/images/tools_indyscan.png)
 
 
 ### Postman
