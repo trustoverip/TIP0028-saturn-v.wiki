@@ -17,10 +17,10 @@ Usage of postman is not an endorsement of the tool but if using the tool here ar
 
 When trying to create the invitation_url QR code there is a convenient API that you can use to generate the QR code and be able to scan directly from postman in the process. First you read and store the invitation_url into a variable.
 
-![](../../docs/images/tools_postman_invite.png)
+![](https://github.com/trustoverip/TIP0028-saturn-v/blob/bfd139adc092f136118f16842f097e050d8b4f31/docs/images/tools_postman_invite.png)
 
 Next you run a request to following url to get a QR code back.
 
 https://api.qrserver.com/v1/create-qr-code/?size=150x150&data={{invitation_url}}
 
-![](../../docs/images/tools_postman_invite_qr.png)
+![](https://github.com/trustoverip/TIP0028-saturn-v/blob/bfd139adc092f136118f16842f097e050d8b4f31/docs/images/tools_postman_invite_qr.png)
